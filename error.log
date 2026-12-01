@@ -94854,3 +94854,30 @@ Last compiled date: 2026/03/29 16:53:47
 2026/12/01 08:28:43.526: Notice: All devices will be recreated. This message is sent by the function on the next line:
 2026/12/01 08:28:43.526: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
 2026/12/01 17:54:49.458: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化1次)
+2026/12/01 21:28:41.685: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:28:41.685: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
+2026/12/01 21:35:19.983: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化1次)
+2026/12/01 21:36:03.625: HResult:-2005270523
+2026/12/01 21:36:03.655: At file: "D:\\Projects\\GithubProjects\\TrafficMonitor\\TrafficMonitor\\TaskBarDlgDrawCommon.cpp" | line: 729.
+Error: Create ID2D1Bitmap1 from dxgi surface failed.
+2026/12/01 21:36:03.655: Handling device loss. HResult = DXGI_ERROR_DEVICE_REMOVED: The graphics device has been physically removed, turned off, or a driver upgrade has occurred. 
+2026/12/01 21:36:03.655: Notice: The D2D1 device will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:36:03.655: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateD2D1Device(const long)
+2026/12/01 21:36:03.655: Notice: D3D10.1 device is invalid. All devices will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:36:03.655: bool __cdecl CTaskBarDlgDrawCommonSupport::IsAllDevicesRecreatedByThisFunction(void)
+2026/12/01 21:36:03.655: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:36:03.655: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
+2026/12/01 21:36:05.869: HResult:-2005270523
+2026/12/01 21:36:05.869: At file: "D:\\Projects\\GithubProjects\\TrafficMonitor\\TrafficMonitor\\TaskBarDlgDrawCommon.cpp" | line: 729.
+Error: Create ID2D1Bitmap1 from dxgi surface failed.
+2026/12/01 21:36:05.869: Handling device loss. HResult = DXGI_ERROR_DEVICE_REMOVED: The graphics device has been physically removed, turned off, or a driver upgrade has occurred. 
+2026/12/01 21:36:05.869: Notice: The D2D1 device will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:36:05.869: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateD2D1Device(const long)
+2026/12/01 21:36:05.869: Notice: D3D10.1 device is invalid. All devices will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:36:05.869: bool __cdecl CTaskBarDlgDrawCommonSupport::IsAllDevicesRecreatedByThisFunction(void)
+2026/12/01 21:36:05.869: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:36:05.869: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
+2026/12/01 21:38:05.875: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/01 21:38:05.875: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
+2026/12/01 21:38:10.861: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化1次)
+2026/12/01 21:38:13.902: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化2次)
