@@ -94934,3 +94934,14 @@ Error: Create ID2D1Bitmap1 from dxgi surface failed.
 2026/12/02 11:41:48.831: Notice: All devices will be recreated. This message is sent by the function on the next line:
 2026/12/02 11:41:48.831: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
 2026/12/02 11:41:53.827: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化1次)
+2026/12/02 12:22:27.285: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化2次)
+2026/12/02 12:22:30.373: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化3次)
+2026/12/02 12:39:11.379: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/02 12:39:11.379: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
+2026/12/02 12:39:13.338: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化1次)
+2026/12/02 12:39:16.369: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化2次)
+2026/12/02 12:39:22.401: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化3次)
+2026/12/02 12:47:15.107: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/02 12:47:15.107: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
+2026/12/02 12:47:16.886: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化1次)
+2026/12/02 12:47:19.905: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化2次)
