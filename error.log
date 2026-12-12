@@ -95028,3 +95028,5 @@ Error: Create ID2D1Bitmap1 from dxgi surface failed.
 2026/12/11 23:55:48.662: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
 2026/12/11 23:55:53.621: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化1次)
 2026/12/11 23:55:56.621: 可能出现了异常，当前选择的连接和期望的连接不一致，已重新获取连接。(已重新初始化2次)
+2026/12/12 11:19:12.503: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/12 11:19:12.503: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
