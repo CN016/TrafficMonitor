@@ -95072,3 +95072,5 @@ Error: Create ID2D1Bitmap1 from dxgi surface failed.
 2026/12/26 13:14:17.501: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
 2026/12/27 15:27:29.443: Notice: All devices will be recreated. This message is sent by the function on the next line:
 2026/12/27 15:27:29.443: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
+2026/12/28 08:37:28.608: Notice: All devices will be recreated. This message is sent by the function on the next line:
+2026/12/28 08:37:28.608: void __cdecl CTaskBarDlgDrawCommonSupport::RecreateAll(void)
